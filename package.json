@@ -1,0 +1,25 @@
+{
+  "name": "icon-library-importer",
+  "version": "1.0.0",
+  "description": "Imports icons from multiple libraries into a unified JSON format",
+  "main": "icon-importer-npm.js",
+  "scripts": {
+    "install-icons": "npm install",
+    "import": "node icon-importer-npm.js",
+    "import-git": "node icon-importer.js"
+  },
+  "keywords": ["icons", "svg", "lucide", "phosphor", "iconoir", "tabler", "remix", "heroicons"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "lucide-static": "^0.456.0",
+    "@phosphor-icons/core": "^2.1.1",
+    "iconoir": "^7.9.0",
+    "@tabler/icons": "^3.23.0",
+    "remixicon": "^4.5.0",
+    "heroicons": "^2.2.0"
+  }
+}
